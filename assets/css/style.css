@@ -1,0 +1,625 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Signika:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Signika', sans-serif;
+    margin: 5x;
+
+}
+
+body.dark-mode {
+    .container-fluid {
+        background-color: #515151;
+    }
+
+    background-color: black;
+    color: #fff;
+}
+
+.container-fluid {
+    background-color: #f9fafc;
+    padding-top: 15px;
+    padding-left: 15px;
+    box-shadow: 5px 5px 5px rgb(99, 97, 97);
+    padding-right: 15px;
+    font-size: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: #ae1d2b;
+}
+
+.section-contact input[type=text],
+.section-contact textarea {
+    display: block;
+    width: 100%;
+    height: 40px;
+    border: 0;
+    background: transparent;
+    border-bottom: 1px solid #ece6e6;
+    outline: 0;
+    margin-top: 10px;
+}
+
+.section-contact textarea {
+    height: 100px;
+    resize: none;
+}
+
+.section-contact-split {
+    display: flex;
+}
+
+.section-contact-split input:first-child {
+    margin-right: 20px;
+}
+
+
+
+
+.enderecos {
+    margin-left: 300px;
+
+    font-size: 16px;
+}
+
+#carousel {
+    top: 100px;
+    z-index: 0;
+    margin: 10px;
+}
+
+.carousel-item {
+    height: 28rem;
+    background-color: #000;
+    color: #fff;
+    position: relative;
+    z-index: 0;
+}
+
+.carousel slide carousel-fade {
+    z-index: 0;
+}
+
+.container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-bottom: 50px;
+    font-family: 'Oswald', sans-serif !important;
+}
+
+.container p {
+    font-size: 22px;
+    font-family: 'Signika', sans-serif;
+}
+
+.overlayImage {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-position: center;
+    background-size: cover;
+    opacity: 0.7;
+}
+
+.corBtn {
+    background-color: #003b71;
+    color: #fff;
+}
+
+.default {
+    margin-top: 100px;
+
+}
+
+.section-title {
+    padding: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 25px;
+    color: var(--body-color);
+}
+
+.default .section-body {
+    margin: auto;
+    max-width: 1140px;
+    display: flex;
+}
+
+.section-left {
+    flex: 1;
+}
+
+.section-left p {
+    font-size: 17px;
+    text-transform: uppercase;
+    line-height: 50px;
+    font-family: 'Signika', sans-serif;
+    color: var(--body-color);
+
+}
+
+.section-right {
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.default-map {
+    background-image: url('../images/CPaaS/mapa.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 900px;
+    margin: auto;
+}
+
+.section-title-map {
+    padding: 20px;
+    font-size: 30px;
+    line-height: 50px;
+    font-family: 'Signika', sans-serif;
+    color: var(--body-color);
+}
+
+.default-cpaas {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-left: 25px;
+
+}
+
+.section-body-cpaas {
+    margin: auto;
+    width: 100%;
+    display: flex;
+    color: var(--body-color);
+}
+
+.section-title-cpaas,
+.section-desc-cpass {
+    padding-left: 50px;
+    padding-right: 50px;
+    text-align: center;
+    font-size: 10px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    color: var(--body-color);
+}
+
+.section-left-cpaas {
+    flex: 1;
+}
+
+.section-left-cpaas {
+    margin-top: 200px;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.section-left-cpaas span {
+    color: #ae1d2b;
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+.default-cpaas-uso {
+
+    padding: 100px;
+    color: var(--body-color);
+}
+
+.section-menus {
+    display: flex;
+}
+
+.section-menu {
+
+    flex: 1;
+    text-align: center;
+    border-right: 1px solid black;
+}
+
+.section-menu:first-child {
+    border-left: 1px solid black;
+}
+
+.section-title-cpaas-uso h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 30px;
+    color: var(--body-color);
+
+}
+
+.section-menu img {
+    width: 100px;
+    margin-bottom: 20px;
+
+}
+
+.section-menu h4 {
+    font-size: 20px;
+
+}
+
+.section-menu p {
+    margin: 20px;
+    font-size: 16px;
+    text-align: center;
+
+}
+
+.contact-form {
+    text-align: center;
+    padding: 50px;
+    color: var(--body-color);
+}
+
+.container-form {
+    display: flex;
+    flex: 1;
+}
+
+.formulario {
+    color: var(--body-color);
+    display: flex;
+    margin-left: 10px;
+
+}
+
+.form-group {
+    width: 500px;
+}
+
+.enderecos {
+    color: var(--body-color);
+}
+
+
+/* Estilos de Resolução
+**************************************************************************************************************/
+@media screen and (max-width: 1068px) {
+
+    .section-body {
+        flex-direction: column;
+    }
+
+    .default-map {
+        height: 400px;
+        width: 100%;
+    }
+
+    .section-left-cpaas {
+        margin-top: 50px;
+    }
+
+    .section-body-cpaas {
+        flex-direction: column;
+        margin-top: 0;
+        align-items: center;
+        color: var(--body-color);
+    }
+
+    .default-cpaas-uso {
+        padding: 0;
+        color: var(--body-color);
+    }
+
+    .section-right-cpaas img {
+        width: 500px;
+    }
+
+    .container-form {
+        flex-direction: column;
+    }
+
+    .enderecos {
+        margin-left: 10px;
+        color: var(--body-color);
+    }
+}
+
+@media (max-width: 968px) {
+
+    .section-left {
+        text-align: justify;
+        margin: 10px;
+    }
+
+    .default-map {
+        margin: 10px;
+    }
+
+}
+
+
+@media (max-width:450px) {
+
+    .carousel-inner h1 {
+        font-size: 17px;
+    }
+
+    .carousel-inner p {
+        font-size: 9px;
+    }
+
+    .section-left p {
+        font-size: 10px;
+        text-transform: uppercase;
+        line-height: 25px;
+        font-family: 'Signika', sans-serif;
+        color: var(--body-color);
+
+    }
+
+    .section-body {
+        flex-direction: column;
+    }
+
+    .video-mobile {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+    }
+
+    .default-map {
+        height: 190px;
+        width: 100%;
+    }
+
+    .section-title-map {
+        padding: 0px;
+        font-size: 15px;
+    }
+
+    .section-title-cpaas {
+        padding: 0px;
+        text-align: center;
+        color: var(--body-color);
+    }
+
+    .section-title-cpaas h3,
+    .section-desc-cpass h3 {
+        font-size: 15px;
+        color: var(--body-color);
+    }
+
+    .section-left-cpaas {
+        font-size: 15px;
+        margin-top: 0px;
+    }
+
+    .section-left-cpaas span {
+        font-size: 18px;
+    }
+
+    .section-body-cpaas {
+        flex-direction: column;
+        margin-top: 0;
+        color: var(--body-color);
+    }
+
+    .default-cpaas-uso {
+        padding: 0;
+        color: var(--body-color);
+    }
+
+    .section-right-cpaas img {
+        width: 300px;
+        margin-left: 30px;
+    }
+
+    .section-title-cpaas-uso h1 {
+        font-size: 18px;
+        color: var(--body-color);
+    }
+
+    .section-menu:first-child {
+        border: 0;
+    }
+
+    .section-menus {
+        flex-direction: column;
+        border: 0;
+
+    }
+
+    .section-menu {
+        border: 0;
+        padding-bottom: 50px;
+
+    }
+
+    .section-menu p,
+    .section-menu h4 {
+        font-size: 15px;
+    }
+
+    .container-form {
+        flex-direction: column;
+    }
+
+    .formulario {
+        margin-left: 20px;
+    }
+
+    .form-control {
+        width: 70%;
+    }
+
+    .enderecos {
+        margin-left: 30px;
+    }
+
+    .enderecos p {
+        font-size: 13px;
+    }
+
+}
+
+/* Estilos do botão flutuante
+--------------------------------------------------------------------------------------------------------- */
+
+button {
+    border: none;
+}
+
+.floating-container {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 100px;
+    height: 100px;
+    margin: 35px 25px;
+}
+
+.floating-container:hover {
+    height: 300px;
+}
+
+.floating-container:hover .floating-button {
+    box-shadow: 0 10px 25px rgba(44, 179, 240, 0.6);
+    transform: translateY(5px);
+    transition: all 0.3s;
+}
+
+.floating-button {
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    margin-top: -50px;
+    margin-left: 50px;
+    background-color: #2cb3f0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 50%;
+    color: #fff;
+    line-height: 65px;
+    text-align: center;
+    font-size: 28px;
+    z-index: 1;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(44, 179, 240, 0.6);
+    transition: all 0.3s;
+}
+
+.float-element {
+    position: relative;
+    display: block;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin: 10px 0px 30px 49px;
+    color: #fff;
+    display: grid;
+    place-items: center;
+    z-index: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.float-element:nth-child(1) {
+    background-color: #42a5f5;
+    box-shadow: 0 20px 20px -10px rgba(66, 165, 245, 0.5);
+}
+
+.float-element:nth-child(2) {
+    background-color: #42a5f5;
+    box-shadow: 0 20px 20px -10px rgba(66, 165, 245, 0.5);
+}
+
+.float-element:nth-child(3) {
+    background-color: #42a5f5;
+    box-shadow: 0 20px 20px -10px rgba(66, 165, 245, 0.5);
+}
+
+@keyframes come-in {
+    0% {
+        opacity: 0;
+    }
+
+    30% {
+        transform: translateX(-50px) scale(0.4);
+    }
+
+    70% {
+        transform: translateX(0px) scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.floating-container:hover .element-container .float-element:nth-child(1) {
+    animation: come-in 0.4s forwards 0.2s;
+}
+
+.floating-container:hover .element-container .float-element:nth-child(2) {
+    animation: come-in 0.4s forwards 0.4s;
+}
+
+.floating-container:hover .element-container .float-element:nth-child(3) {
+    animation: come-in 0.4s forwards 0.6s;
+}
+
+
+@media (max-width:450px) {
+
+    .floating-button {
+        display: flex;
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        background-color: #2cb3f0;
+        bottom: 0;
+        margin-top: -50px;
+        margin-left: 50px;
+        right: 0;
+        border-radius: 50%;
+        color: #fff;
+        line-height: 30px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        font-size: 20px;
+        z-index: 1;
+        cursor: pointer;
+        box-shadow: 0 10px 25px rgba(44, 179, 240, 0.6);
+        transition: all 0.3s;
+    }
+
+    .float-element {
+        position: relative;
+        display: block;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        margin: 40px 0px 30px 49px;
+        color: #fff;
+        display: grid;
+        place-items: center;
+        z-index: 0;
+        opacity: 0;
+        cursor: pointer;
+
+
+    }
+}

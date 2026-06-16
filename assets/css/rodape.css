@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    background-color: #f2f2f2;
+}
+
+.rodape {
+    background-color: #252525;
+    padding: 5px;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-area {
+    border-radius: 1%;
+}
+
+.footer-item-area1 {
+    display: flex;
+    flex: 1;
+}
+
+.footer-social {
+    margin: 10px;
+    margin-right: 100px;
+    width: 1920px;
+}
+
+.footer-social img {
+    margin-right: 10px;
+    width:  50px;
+    height: 50px;
+    float: right;
+
+}
+
+.logo-rodape {
+    margin-top: 100px;
+    margin: 10px;
+    height: 50px;
+    width: 25px;
+}
+
+.line {
+    background-color: #ccc;
+    height: 2px;
+    
+    margin-left: 15px;
+}
+
+.map-site {
+    height: 20px;
+}
+
+.map-site p {
+    margin: 5px;
+    color: white;
+    text-align: center;
+    font-size: 15px;
+}
+
+/* Estilos de Resolução
+**************************************************************************************************************/
+
+
+@media (max-width: 968px) {
+
+
+    .rodape {
+        width: 100%;
+    }
+
+    .map-site {
+        margin-left: 0;
+    }
+
+    .footer-social {
+        margin: 20px;
+        margin-right: 80px;
+        width: 1520px;
+    }
+
+    .footer-social img {
+        margin-right: 10px;
+        width: 50px;
+        height: 50px;
+        float: right;
+
+    }
+
+    .logo-rodape {
+        height: 80px;
+        width: 15px;
+        margin-top: 2px;
+    }
+
+    #logo-rodape {
+
+        height: 60px;
+        width: 150px;
+    }
+
+}
+
+@media (max-width:450px) {
+
+    .logo-rodape {
+        height: 80px;
+        width: 15px;
+        height: 30px;
+        margin-top: 2px;
+    }
+
+    #logo-rodape {
+
+        height: 60px;
+        width: 150px;
+    }
+
+
+    .map-site {
+        margin-left: 0;
+    }
+
+    .footer-social {
+        margin: 40px;
+        margin-right: 40px;
+    }
+
+    .footer-social img {
+        margin-right: 5px;
+        width: 40px;
+        height: 40px;
+        float: right;
+    }
+
+  
+}
